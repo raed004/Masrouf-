@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Masrouf</string>
+    <string name="amount_dt">%1$s DT</string>
+    <string name="err_required">This field is required</string>
+    <string name="err_amount">Enter a valid amount greater than 0 (max. 3 decimals)</string>
+    <string name="cd_esprit_logo">Esprit School of Business logo</string>
+    <string name="setup_subtitle">Your student budget in dinars</string>
+    <string name="label_name">Your name</string>
+    <string name="hint_name">e.g. Salah</string>
+    <string name="label_allowance">Budget for this month (DT)</string>
+    <string name="hint_allowance">e.g. 300.000</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_save_continue">Save and continue</string>
+    <string name="supervised_by">Supervised by Mme %1$s</string>
+    <string name="brand_secondary">مصروف</string>
+    <string name="cd_masrouf_logo">Masrouf logo</string>
+    <string name="academic_project">Academic project</string>
+    <string name="module_name">Mobile Development module</string>
+    <string name="title_add">Add an expense</string>
+    <string name="greeting">Ahla, %1$s!</string>
+    <string name="remaining_label">Left to spend this month</string>
+    <string name="label_amount">Amount (DT)</string>
+    <string name="hint_amount">e.g. 2.500</string>
+    <string name="label_category">Category</string>
+    <string name="cat_food">Food (sandwich, groceries, restaurant)</string>
+    <string name="cat_transport">Transport (louage, metro, taxi)</string>
+    <string name="cat_cafe">Café &amp; outings</string>
+    <string name="cat_phone">Phone credit &amp; internet</string>
+    <string name="cat_studies">Studies (photocopies, books)</string>
+    <string name="cat_leisure">Leisure &amp; other</string>
+    <string name="cat_short_food">Food</string>
+    <string name="cat_short_transport">Transport</string>
+    <string name="cat_short_cafe">Café</string>
+    <string name="cat_short_phone">Phone</string>
+    <string name="cat_short_studies">Studies</string>
+    <string name="cat_short_leisure">Leisure</string>
+    <string name="err_category">Choose a category</string>
+    <string name="btn_add">Add expense</string>
+    <string name="btn_see_summary">See my month</string>
+    <string name="toast_added">Added: %1$s · %2$s</string>
+    <string name="toast_over_budget">Careful: you have gone over your budget!</string>
+    <string name="title_summary">My month</string>
+    <string name="label_budget">Budget</string>
+    <string name="label_spent">Spent</string>
+    <string name="label_remaining">Left</string>
+    <string name="percent_used">%1$d%% of your budget used</string>
+    <string name="expense_count">Expenses recorded: %1$d</string>
+    <string name="by_category">By category</string>
+    <string name="col_category">Category</string>
+    <string name="col_amount">Amount</string>
+    <string name="col_share">Share</string>
+    <string name="top_category">Most of your money goes to: %1$s</string>
+    <string name="no_expense_yet">No expenses yet this month.</string>
+    <string name="btn_goals">Goals &amp; tips</string>
+    <string name="btn_new_month">Start a new month</string>
+    <string name="dialog_new_month_title">Start a new month?</string>
+    <string name="dialog_new_month_msg">All expenses will be deleted. Your name, budget and goal are kept.</string>
+    <string name="dialog_yes">Yes, reset</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="toast_reset">New month started</string>
+    <string name="title_goals">Goals &amp; tips</string>
+    <string name="label_goal">How much do you want to save this month? (DT)</string>
+    <string name="hint_goal">e.g. 50.000</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="err_goal">Enter a valid amount (0 or more, max. 3 decimals)</string>
+    <string name="days_left">Days left this month: %1$d</string>
+    <string name="goal_ok">You can spend up to %1$s per day and still save %2$s.</string>
+    <string name="goal_ko">With what you have left, you cannot save %1$s this month: %2$s are missing.</string>
+    <string name="goal_over_budget">You have already gone over your budget by %1$s.</string>
+    <string name="goal_set_first">Enter a goal and tap Calculate.</string>
+    <string name="tips_title">Tips to spend less</string>
+    <string name="footer_setup">Developed by Salsabil Ben Elhadj</string>
+    <string name="footer_add">Developed by Salah Chebbi</string>
+    <string name="footer_summary">Developed by Raed Meddeb</string>
+    <string name="footer_goals">Developed by Ines Ayed</string>
+    <string name="teacher_name" translatable="false">Sourour Belhadj Rhouma</string>
+    <string name="school_year" translatable="false">Esprit School of Business · 2026–2027</string>
+    <string name="percent_value" translatable="false">%1$d%%</string>
+    <string-array name="tips">
+        <item>Put your savings aside at the start of the month, not at the end.</item>
+        <item>If you commute every day, a monthly transport subscription costs less than single tickets.</item>
+        <item>Share louage and taxi rides with friends going the same way.</item>
+        <item>Bring lunch from home instead of buying fast food every day.</item>
+        <item>Choose a monthly internet pack instead of many small recharges.</item>
+        <item>Do your groceries at the market and compare prices before buying.</item>
+    </string-array>
+</resources>

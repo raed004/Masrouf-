@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Masrouf</string>
+    <string name="amount_dt">%1$s DT</string>
+    <string name="err_required">Ce champ est obligatoire</string>
+    <string name="err_amount">Saisis un montant valide supérieur à 0 (3 décimales max.)</string>
+    <string name="cd_esprit_logo">Logo d\'Esprit School of Business</string>
+    <string name="setup_subtitle">Ton budget étudiant en dinars</string>
+    <string name="label_name">Ton prénom</string>
+    <string name="hint_name">ex. Salah</string>
+    <string name="label_allowance">Budget de ce mois (DT)</string>
+    <string name="hint_allowance">ex. 300.000</string>
+    <string name="btn_start">Commencer</string>
+    <string name="btn_save_continue">Enregistrer et continuer</string>
+    <string name="supervised_by">Encadré par Mme %1$s</string>
+    <string name="brand_secondary">مصروف</string>
+    <string name="cd_masrouf_logo">Logo de Masrouf</string>
+    <string name="academic_project">Projet académique</string>
+    <string name="module_name">Module Développement mobile</string>
+    <string name="title_add">Ajouter une dépense</string>
+    <string name="greeting">Ahla, %1$s !</string>
+    <string name="remaining_label">Reste à dépenser ce mois-ci</string>
+    <string name="label_amount">Montant (DT)</string>
+    <string name="hint_amount">ex. 2.500</string>
+    <string name="label_category">Catégorie</string>
+    <string name="cat_food">Nourriture (sandwich, courses, resto)</string>
+    <string name="cat_transport">Transport (louage, métro, taxi)</string>
+    <string name="cat_cafe">Café &amp; sorties</string>
+    <string name="cat_phone">Recharge &amp; internet</string>
+    <string name="cat_studies">Études (photocopies, livres)</string>
+    <string name="cat_leisure">Loisirs &amp; autres</string>
+    <string name="cat_short_food">Nourriture</string>
+    <string name="cat_short_transport">Transport</string>
+    <string name="cat_short_cafe">Café</string>
+    <string name="cat_short_phone">Téléphone</string>
+    <string name="cat_short_studies">Études</string>
+    <string name="cat_short_leisure">Loisirs</string>
+    <string name="err_category">Choisis une catégorie</string>
+    <string name="btn_add">Ajouter la dépense</string>
+    <string name="btn_see_summary">Voir mon mois</string>
+    <string name="toast_added">Ajouté : %1$s · %2$s</string>
+    <string name="toast_over_budget">Attention : tu as dépassé ton budget !</string>
+    <string name="title_summary">Mon mois</string>
+    <string name="label_budget">Budget</string>
+    <string name="label_spent">Dépensé</string>
+    <string name="label_remaining">Reste</string>
+    <string name="percent_used">%1$d%% de ton budget utilisé</string>
+    <string name="expense_count">Dépenses enregistrées : %1$d</string>
+    <string name="by_category">Par catégorie</string>
+    <string name="col_category">Catégorie</string>
+    <string name="col_amount">Montant</string>
+    <string name="col_share">Part</string>
+    <string name="top_category">La plus grosse part va à : %1$s</string>
+    <string name="no_expense_yet">Aucune dépense ce mois-ci.</string>
+    <string name="btn_goals">Objectifs &amp; conseils</string>
+    <string name="btn_new_month">Commencer un nouveau mois</string>
+    <string name="dialog_new_month_title">Commencer un nouveau mois ?</string>
+    <string name="dialog_new_month_msg">Toutes les dépenses seront supprimées. Ton prénom, ton budget et ton objectif sont conservés.</string>
+    <string name="dialog_yes">Oui, réinitialiser</string>
+    <string name="dialog_cancel">Annuler</string>
+    <string name="toast_reset">Nouveau mois commencé</string>
+    <string name="title_goals">Objectifs &amp; conseils</string>
+    <string name="label_goal">Combien veux-tu économiser ce mois-ci ? (DT)</string>
+    <string name="hint_goal">ex. 50.000</string>
+    <string name="btn_calculate">Calculer</string>
+    <string name="err_goal">Saisis un montant valide (0 ou plus, 3 décimales max.)</string>
+    <string name="days_left">Jours restants ce mois-ci : %1$d</string>
+    <string name="goal_ok">Tu peux dépenser jusqu\'à %1$s par jour et économiser quand même %2$s.</string>
+    <string name="goal_ko">Avec ce qu\'il te reste, tu ne peux pas économiser %1$s ce mois-ci : il manque %2$s.</string>
+    <string name="goal_over_budget">Tu as déjà dépassé ton budget de %1$s.</string>
+    <string name="goal_set_first">Saisis un objectif puis appuie sur Calculer.</string>
+    <string name="tips_title">Astuces pour dépenser moins</string>
+    <string name="footer_setup">Réalisé par Salsabil Ben Elhadj</string>
+    <string name="footer_add">Réalisé par Salah Chebbi</string>
+    <string name="footer_summary">Réalisé par Raed Meddeb</string>
+    <string name="footer_goals">Réalisé par Ines Ayed</string>
+    <string-array name="tips">
+        <item>Mets ton épargne de côté au début du mois, pas à la fin.</item>
+        <item>Si tu te déplaces tous les jours, un abonnement mensuel coûte moins cher que les tickets.</item>
+        <item>Partage le louage ou le taxi avec des amis qui vont dans la même direction.</item>
+        <item>Apporte ton déjeuner de la maison au lieu d\'acheter un fast-food chaque jour.</item>
+        <item>Choisis un forfait internet mensuel plutôt que plein de petites recharges.</item>
+        <item>Fais tes courses au marché et compare les prix avant d\'acheter.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Masrouf identity: light blue and white -->
+    <color name="brand_blue">#1E6FD9</color>      <!-- Masrouf Blue: top bar, buttons -->
+    <color name="brand_blue_dark">#1858AD</color> <!-- pressed buttons -->
+    <color name="brand_sky">#5BB8F5</color>       <!-- Sky: coin of the logo, accents -->
+    <color name="brand_ice">#EEF6FF</color>       <!-- Ice: screen background -->
+    <color name="brand_navy">#0F2A47</color>      <!-- Navy: titles and text -->
+    <color name="slate">#5B6B7F</color>           <!-- secondary text -->
+    <color name="mist">#D6E6F7</color>            <!-- borders -->
+    <color name="mint">#1B7F4E</color>            <!-- on track -->
+    <color name="coral">#C8323C</color>           <!-- errors, budget exceeded -->
+    <color name="ic_launcher_background">#1E6FD9</color>
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصروف</string>
+    <string name="amount_dt">%1$s د.ت</string>
+    <string name="err_required">هذا الحقل مطلوب</string>
+    <string name="err_amount">أدخل مبلغا صحيحا أكبر من 0 (3 أرقام عشرية كحد أقصى)</string>
+    <string name="cd_esprit_logo">شعار Esprit School of Business</string>
+    <string name="setup_subtitle">ميزانيتك الطلابية بالدينار</string>
+    <string name="label_name">اسمك</string>
+    <string name="hint_name">مثال: صالح</string>
+    <string name="label_allowance">ميزانية هذا الشهر (د.ت)</string>
+    <string name="hint_allowance">مثال: 300.000</string>
+    <string name="btn_start">ابدأ</string>
+    <string name="btn_save_continue">حفظ ومتابعة</string>
+    <string name="supervised_by">تحت إشراف السيدة %1$s</string>
+    <string name="brand_secondary">Masrouf</string>
+    <string name="cd_masrouf_logo">شعار مصروف</string>
+    <string name="academic_project">مشروع أكاديمي</string>
+    <string name="module_name">مادة تطوير تطبيقات الهاتف الجوال</string>
+    <string name="title_add">إضافة مصروف</string>
+    <string name="greeting">أهلا، %1$s!</string>
+    <string name="remaining_label">المتبقي لهذا الشهر</string>
+    <string name="label_amount">المبلغ (د.ت)</string>
+    <string name="hint_amount">مثال: 2.500</string>
+    <string name="label_category">الصنف</string>
+    <string name="cat_food">الأكل (سندويتش، قضية، مطعم)</string>
+    <string name="cat_transport">النقل (لواج، مترو، تاكسي)</string>
+    <string name="cat_cafe">القهوة والخرجات</string>
+    <string name="cat_phone">الرصيد والإنترنت</string>
+    <string name="cat_studies">الدراسة (نسخ، كتب)</string>
+    <string name="cat_leisure">الترفيه وأخرى</string>
+    <string name="cat_short_food">الأكل</string>
+    <string name="cat_short_transport">النقل</string>
+    <string name="cat_short_cafe">القهوة</string>
+    <string name="cat_short_phone">الهاتف</string>
+    <string name="cat_short_studies">الدراسة</string>
+    <string name="cat_short_leisure">الترفيه</string>
+    <string name="err_category">اختر صنفا</string>
+    <string name="btn_add">أضف المصروف</string>
+    <string name="btn_see_summary">عرض شهري</string>
+    <string name="toast_added">تمت الإضافة: %1$s · %2$s</string>
+    <string name="toast_over_budget">انتبه: لقد تجاوزت ميزانيتك!</string>
+    <string name="title_summary">شهري</string>
+    <string name="label_budget">الميزانية</string>
+    <string name="label_spent">المصروف</string>
+    <string name="label_remaining">المتبقي</string>
+    <string name="percent_used">تم استعمال %1$d%% من ميزانيتك</string>
+    <string name="expense_count">عدد المصاريف المسجلة: %1$d</string>
+    <string name="by_category">حسب الصنف</string>
+    <string name="col_category">الصنف</string>
+    <string name="col_amount">المبلغ</string>
+    <string name="col_share">النسبة</string>
+    <string name="top_category">أكبر جزء من مصروفك يذهب إلى: %1$s</string>
+    <string name="no_expense_yet">لا توجد مصاريف هذا الشهر بعد.</string>
+    <string name="btn_goals">الأهداف والنصائح</string>
+    <string name="btn_new_month">بدء شهر جديد</string>
+    <string name="dialog_new_month_title">بدء شهر جديد؟</string>
+    <string name="dialog_new_month_msg">سيتم حذف كل المصاريف. سيتم الاحتفاظ باسمك وميزانيتك وهدفك.</string>
+    <string name="dialog_yes">نعم، أعد التعيين</string>
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="toast_reset">بدأ شهر جديد</string>
+    <string name="title_goals">الأهداف والنصائح</string>
+    <string name="label_goal">كم تريد أن تدّخر هذا الشهر؟ (د.ت)</string>
+    <string name="hint_goal">مثال: 50.000</string>
+    <string name="btn_calculate">احسب</string>
+    <string name="err_goal">أدخل مبلغا صحيحا (0 أو أكثر، 3 أرقام عشرية كحد أقصى)</string>
+    <string name="days_left">الأيام المتبقية في هذا الشهر: %1$d</string>
+    <string name="goal_ok">يمكنك صرف %1$s في اليوم كحد أقصى مع ادخار %2$s.</string>
+    <string name="goal_ko">بما تبقى لديك، لا يمكنك ادخار %1$s هذا الشهر: ينقصك %2$s.</string>
+    <string name="goal_over_budget">لقد تجاوزت ميزانيتك بـ %1$s.</string>
+    <string name="goal_set_first">أدخل هدفا ثم اضغط على احسب.</string>
+    <string name="tips_title">نصائح للتقليل من المصاريف</string>
+    <string name="footer_setup">من إنجاز Salsabil Ben Elhadj</string>
+    <string name="footer_add">من إنجاز Salah Chebbi</string>
+    <string name="footer_summary">من إنجاز Raed Meddeb</string>
+    <string name="footer_goals">من إنجاز Ines Ayed</string>
+    <string-array name="tips">
+        <item>خبّي فلوس الادخار في بداية الشهر، موش في آخرو.</item>
+        <item>إذا تتنقل كل يوم، الاشتراك الشهري في النقل أرخص من التذاكر.</item>
+        <item>اقسم اللواج والتاكسي مع أصحابك اللي ماشين لنفس البلاصة.</item>
+        <item>جيب الغدا من الدار عوض ما تشري فاست فود كل يوم.</item>
+        <item>اختار فورفي إنترنت شهري عوض برشا شحنات صغار.</item>
+        <item>اشري قضيتك من السوق وقارن الأسوام قبل ما تشري.</item>
+    </string-array>
+</resources>
